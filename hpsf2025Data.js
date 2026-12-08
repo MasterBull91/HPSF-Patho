@@ -7,7 +7,7 @@ window.HPSF_2025_DATA = {
   categories: [
     {
       id: "CHEM_IN",
-      label: "Chem Path — In-House",
+      label: "Chem Path - In-House",
       items: [
         "ACETAMINOPHEN / PARACETAMOL",
         "ALT",
@@ -81,7 +81,7 @@ window.HPSF_2025_DATA = {
     },
     {
       id: "CHEM_OUT",
-      label: "Chem Path — Send-Away",
+      label: "Chem Path - Send-Away",
       items: [
         "5-HIAA (24H URINE)",
         "17-HYDROXYPROGESTERONE (17OHP)",
@@ -124,7 +124,7 @@ window.HPSF_2025_DATA = {
     },
     {
       id: "MICRO_IN",
-      label: "Microbiology — In-House",
+      label: "Microbiology - In-House",
       items: [
         "AFB DIRECT SMEAR",
         "ALERT ORGANISM SCREENING (CRE / VRE / MRSA)",
@@ -157,12 +157,12 @@ window.HPSF_2025_DATA = {
     },
     {
       id: "MICRO_OUT",
-      label: "Microbiology — Send-Away",
+      label: "Microbiology - Send-Away",
       items: [
         "ALLERGY (SPECIFIC / TOTAL IGE)",
         "AMOEBIASIS / FILARIASIS / LEISHMANIASIS / SCHISTOSOMIASIS / TOXO",
         "AUTOIMMUNE / CONNECTIVE TISSUE (ANA, ANCA, ENA, DSDNA, ANTI-CCP, APLA, TISSUE AB, SLA, MYOSITIS, SKIN AB)",
-        "NEUROIMMUNOLOGY (AQ4, ANTI-GANGLLIOSIDE, NMDAR, PNS)",
+        "NEUROIMMUNOLOGY (AQ4, ANTI-GANGLIOSIDE, NMDAR, PNS)",
         "ASPERGILLUS GALACTOMANNAN / BETA-D-GLUCAN / CRYPTOCOCCAL AG",
         "BARTONELLA / BORRELIA / BRUCELLA / COXIELLA / RICKETTSIA",
         "BK VIRUS / CMV / EBV / HSV / VZV / MEASLES / RUBELLA / MUMPS / ENTEROVIRUS / HFMD / MERS-COV / MPOX / ZIKA",
@@ -300,7 +300,7 @@ window.HPSF_2025_DATA = {
     {code:"URIC ACID",name:"Serum Uric Acid",scope:"IN",unit:"Chemical Pathology",specimen:"Blood",tube:"Lithium Heparin",col:"GREEN",qty:"1 tube",vol:"3 mL (Paed 0.5-1 mL)",form:"PER-PAT 301",tat:"4 hours",refLab:"Chem Path In-House",remarks:"High purine/protein intake can influence levels; mix gently."},
     {code:"URINE ALBUMIN / UACR / UPCR",name:"Urine Albumin, UACR & UPCR",scope:"IN",unit:"Chemical Pathology",specimen:"Urine",tube:"Urine Container",col:"STERILE",qty:"1 container",vol:"10 mL random",form:"PER-PAT 301",tat:"1 working day",refLab:"Chem Path In-House",remarks:"First morning void urine recommended for UACR."},
     {code:"UFEME",name:"Urine Analysis (UFEME)",scope:"IN",unit:"Chemical Pathology",specimen:"Urine",tube:"Urine Container",col:"STERILE",qty:"1 container",vol:"10 mL",form:"PER-PAT 301",tat:"4 hours",refLab:"Chem Path In-House",remarks:"Send fresh specimen promptly."},
-    {code:"URINE ELECTROLYTES / MINERALS / DIASTASE / PARAQUAT / 24H PROTEIN",name:"Urine Electrolytes, Ca, Mg, PO4, Urea, Uric Acid, Diastase, Paraquat & 24h Protein",scope:"IN",unit:"Chemical Pathology",specimen:"Random or 24h Urine",tube:"Urine Container / 24h Container (Thymol or Boric Acid)",col:"STERILE",qty:"1 container",vol:"Random >=10 mL; 24h >=500 mL",form:"PER-PAT 301",tat:"4h / 1d (Paraquat STAT 90m)",refLab:"Chem Path In-House",remarks:"24h urine volume >=500 mL (except ESRF/paediatric); random urine lacks reference range for several 24h analytes."},
+    {code:"URINE ELECTROLYTES / MINERALS / DIASTASE / PARAQUAT / 24H PROTEIN",name:"Urine Electrolytes, Ca, Mg, PO4, Urea, Uric Acid, Diastase, Paraquat & 24h Protein",scope:"IN",unit:"Chemical Pathology",specimen:"Random or 24h Urine",tube:"Urine Container / 24h Container (Thymol or Boric Acid)",col:"STERILE",qty:"1 container",vol:"Random >=10 mL; 24h >=500 mL",form:"PER-PAT 301",tat:"4h / 1d (Paraquat STAT 90m)",refLab:"Chem Path In-House",remarks:"24h urine volume >=500 mL (except ESRF/paed); random urine lacks reference range for several 24h analytes."},
     {code:"VALPROIC ACID",name:"Valproic Acid TDM",scope:"IN",unit:"Chemical Pathology",specimen:"Blood",tube:"Plain Tube Without Gel",col:"PLAIN",qty:"1 tube",vol:"3 mL (Paed 0.5-1 mL)",form:"BORANG PHIS / PER-PAT 301",tat:"Mon 4h / Toxic 2h",refLab:"Chem Path In-House",remarks:"Indicate exact sampling time and dose timing."},
     {code:"VANCOMYCIN",name:"Vancomycin TDM",scope:"IN",unit:"Chemical Pathology",specimen:"Blood",tube:"Plain Tube Without Gel",col:"PLAIN",qty:"1 tube",vol:"3 mL (Paed 0.5-1 mL)",form:"BORANG PHIS / PER-PAT 301",tat:"Mon 4h / Toxic 2h",refLab:"Chem Path In-House",remarks:"Indicate trough/peak and last dose time."},
     {code:"VITAMIN B12",name:"Serum Vitamin B12",scope:"IN",unit:"Chemical Pathology",specimen:"Blood",tube:"Plain Tube with Gel",col:"YELLOW",qty:"1 tube",vol:"3 mL (Paed 0.5-1 mL)",form:"PER-PAT 301",tat:"5 working days",refLab:"Chem Path In-House",remarks:"Batch test (Wednesday)."},
@@ -353,30 +353,30 @@ window.HPSF_2025_DATA = {
     {code:"CSF FEME (CELL COUNT, INDIA INK, BACTERIAL AG)",name:"CSF FEME (Cell Count, India Ink, Bacterial Antigen)",scope:"IN",unit:"Medical Microbiology",specimen:"CSF",tube:"Sterile Bijou Bottle",col:"STERILE",qty:"1 bijou bottle",vol:"10 drops",form:"PER-PAT 301",tat:"1 hour",refLab:"Microbiology In-House",remarks:"Send immediately; DO NOT refrigerate. Needs pathologist on-call grant; alert bacteriology lab prior to dispatch."},
     {code:"C. DIFFICILE AG & TOXIN",name:"Clostridium difficile Antigen & Toxin Test",scope:"IN",unit:"Medical Microbiology",specimen:"Fresh Stool",tube:"Sterile Container",col:"STERILE",qty:"1 container",vol:"50 mg (3-5 mL watery)",form:"PER-PAT 301",tat:"24 hours",refLab:"Microbiology In-House",remarks:"Loose/watery stool only (fill <=1/3 to prevent leak); formed stool and rectal swabs rejected."},
     {code:"CORYNEBACTERIUM DIPHTHERIAE C&S",name:"Corynebacterium diphtheriae Culture & Sensitivity",scope:"IN",unit:"Medical Microbiology",specimen:"NPS / Throat Swab / NPA",tube:"Amies Charcoal Swab / Sterile Container",col:"STERILE",qty:"1 swab/container",vol:"NPA 1-3 mL",form:"PER-PAT 301",tat:"2-5 days",refLab:"Microbiology In-House",remarks:"Notify lab/clinical team promptly when diphtheria is suspected."},
-    {code:"COVID-19 RTK",name:"COVID-19 Antigen Rapid Test",scope:"IN",unit:"Medical Microbiology",specimen:"Nasopharyngeal Swab",tube:"Falcon Tube / Plain Flocked Swab",col:"SPECIAL",qty:"1 swab/kit",vol:"NA",form:"PER-PAT 301",tat:"2-4 hours",refLab:"Microbiology In-House",remarks:"Send immediately at 2-8°C; follow triple-layer/cold-chain packaging."},
+    {code:"COVID-19 RTK",name:"COVID-19 Antigen Rapid Test",scope:"IN",unit:"Medical Microbiology",specimen:"Nasopharyngeal Swab",tube:"Falcon Tube / Plain Flocked Swab",col:"SPECIAL",qty:"1 swab/kit",vol:"NA",form:"PER-PAT 301",tat:"2-4 hours",refLab:"Microbiology In-House",remarks:"Send immediately at 2-8 deg C; follow triple-layer/cold-chain packaging."},
     {code:"EYE / EAR / GENITAL / PUS / SPUTUM / THROAT / TRACHEAL C&S",name:"Routine Bacteriology Cultures (Eye, Ear, Endocervical, HVS, Urethral, Pus, Sputum, Throat, BAL/TA)",scope:"IN",unit:"Medical Microbiology",specimen:"Swab / Aspirate / Sputum / Fluid",tube:"Amies Charcoal Swab / Sterile Container",col:"STERILE",qty:"1 swab/container",vol:">=1.0 mL aspirate/sputum; >=3 mL pus",form:"PER-PAT 301",tat:"2-5 days",refLab:"Microbiology In-House",remarks:"Dry swabs rejected; wound swabs require specialist countersign; rinse mouth before sputum; HVS is for candidiasis/vaginitis, not gonorrhoea."},
     {code:"FUNGAL CULTURE",name:"Fungal Culture",scope:"IN",unit:"Medical Microbiology",specimen:"Hair, Nail, Skin Scraping, Pus, Tissue, CSF, Body Fluid",tube:"Sterile Container",col:"STERILE",qty:"1 container",vol:">=1.0 mL pus/fluid",form:"PER-PAT 301",tat:"14 days if no growth",refLab:"Microbiology In-House",remarks:"Tissue in formalin is rejected for culture; keep small tissue moist with sterile saline."},
     {code:"GENEXPERT MTB/RIF ULTRA",name:"GeneXpert MTB/RIF Ultra",scope:"IN",unit:"Medical Microbiology",specimen:"Sputum, Tissue, Pus, Body Fluid (excl. Pleural), BAL, CSF",tube:"Universal Container in Cold Box/Ice",col:"SPECIAL",qty:"1 container",vol:"Sputum/bone/fluid >1 mL; CSF >=0.1 mL",form:"TBIS 20C",tat:"1 working day",refLab:"Microbiology / HSAJB",remarks:"Requires grant from Microbiologist / Chest Respiratory HSAJB; send in ice/cold box."},
     {code:"HBSAG / HCV / HIV AG/AB",name:"Hepatitis B, Hepatitis C & HIV Serology / Rapid Tests",scope:"IN",unit:"Medical Microbiology",specimen:"Blood",tube:"Plain Gel Tube",col:"YELLOW",qty:"1 tube",vol:"5.0 mL",form:"PER-PAT 301 / HIV 97",tat:"Rapid 1h / CMIA 3-5d",refLab:"Microbiology In-House",remarks:"Rapid tests require pathologist on-call grant; repeat screening <3 months may be rejected; seal & maintain chain of custody if medicolegal."},
-    {code:"LEPTOSPIROSIS IGM",name:"Leptospirosis IgM Test",scope:"IN",unit:"Medical Microbiology",specimen:"Blood",tube:"Plain Gel Tube",col:"YELLOW",qty:"1 tube",vol:"5.0 mL",form:"PER-PAT 301 & MKAK-BPU-U01",tat:"1 working day",refLab:"Microbiology In-House / MKAK",remarks:"Positive/inconclusive IgM sent for MAT; early IgM can be negative—repeat after 14 days or pre-discharge if indicated."},
+    {code:"LEPTOSPIROSIS IGM",name:"Leptospirosis IgM Test",scope:"IN",unit:"Medical Microbiology",specimen:"Blood",tube:"Plain Gel Tube",col:"YELLOW",qty:"1 tube",vol:"5.0 mL",form:"PER-PAT 301 & MKAK-BPU-U01",tat:"1 working day",refLab:"Microbiology In-House / MKAK",remarks:"Positive/inconclusive IgM sent for MAT; early IgM can be negative - repeat after 14 days or pre-discharge if indicated."},
     {code:"MYCOBACTERIUM CULTURE & SENSITIVITY",name:"Mycobacterium Culture & Sensitivity",scope:"IN",unit:"Medical Microbiology",specimen:"Sputum, Body Fluid, Tissue, Gastric Lavage (Paed only)",tube:"Sterile Container",col:"STERILE",qty:"1 container",vol:"5.0 - 10.0 mL",form:"TBIS 20C",tat:"Up to 8 weeks",refLab:"Microbiology In-House",remarks:"Use TBIS 20C form; send promptly."},
     {code:"MYCOPLASMA PNEUMONIAE SEROLOGY",name:"Mycoplasma pneumoniae Serology",scope:"IN",unit:"Medical Microbiology",specimen:"Blood",tube:"Plain Gel Tube",col:"YELLOW",qty:"1 tube",vol:"5.0 mL",form:"PER-PAT 301",tat:"3-5 working days",refLab:"Microbiology In-House",remarks:"Avoid hemolysis, lipemia, or icterus."},
-    {code:"QIASTAT RESPIRATORY PANEL",name:"QIAstat Rapid Molecular Respiratory Panel",scope:"IN",unit:"Medical Microbiology",specimen:"NPS / NPA / ETT Aspirate",tube:"UTM / Sterile Container",col:"SPECIAL",qty:"1 swab/container",vol:">=1.0 mL ETT",form:"PER-PAT 301",tat:"1 working day",refLab:"Microbiology In-House",remarks:"Discuss with Clinical Microbiologist before request; send immediately at 2-8°C."},
-    {code:"RESPIRATORY VIRUS COMBO (INFLUENZA A/B, RSV, ADENO)",name:"Respiratory Virus Screening (Influenza A/B, RSV, Adenovirus)",scope:"IN",unit:"Medical Microbiology",specimen:"NPS / NPA",tube:"Falcon Tube / Sterile Container",col:"SPECIAL",qty:"1 swab/container",vol:"NA",form:"PER-PAT 301",tat:"Per lab",refLab:"Microbiology In-House",remarks:"Send immediately at 2-8°C."},
-    {code:"ROTA / ADENOVIRUS STOOL AG",name:"Rotavirus / Adenovirus Stool Antigen Detection",scope:"IN",unit:"Medical Microbiology",specimen:"Fresh Stool",tube:"Sterile Container",col:"STERILE",qty:"1 container",vol:"50 mg (3-5 mL watery)",form:"PER-PAT 301",tat:"24 hours",refLab:"Microbiology In-House",remarks:"Loose/watery stool only (fill <=1/3); formed stool and rectal swabs rejected."},
+    {code:"QIASTAT RESPIRATORY PANEL",name:"QIAstat Rapid Molecular Respiratory Panel",scope:"IN",unit:"Medical Microbiology",specimen:"NPS / NPA / ETT Aspirate",tube:"UTM / Sterile Container",col:"SPECIAL",qty:"1 swab/container",vol:">=1.0 mL ETT",form:"PER-PAT 301",tat:"1 working day",refLab:"Microbiology In-House",remarks:"Discuss with Clinical Microbiologist before request; send immediately at 2-8 deg C."},
+    {code:"RESPIRATORY VIRUS COMBO (INFLUENZA A/B, RSV, ADENO)",name:"Respiratory Virus Screening (Influenza A/B, RSV, Adenovirus)",scope:"IN",unit:"Medical Microbiology",specimen:"NPS / NPA",tube:"Falcon Tube / Sterile Container",col:"SPECIAL",qty:"1 swab/container",vol:"NA",form:"PER-PAT 301",tat:"Per lab",refLab:"Microbiology In-House",remarks:"Send immediately at 2-8 deg C."},
+    {code:"ROTA / ADENOVIRUS STOOL AG",name:"Rotavirus / Adenovirus Stool Antigen Detection",scope:"IN",unit:"Medical Microbiology",specimen:"Fresh Stool",tube:"Sterile Container",col:"STERILE",qty:"1 container",vol:"50 mg (3-5 mL watery)",form:"PER-PAT 301",tat:"24 hours",refLab:"Microbiology In-House",remarks:"Loose/watery stool only (fill <=1/3 to prevent leak); formed stool and rectal swabs rejected."},
     {code:"RPR / SYPHILIS RAPID / TPPA",name:"Syphilis Serology (RPR, Rapid Kit & TPPA)",scope:"IN",unit:"Medical Microbiology",specimen:"Blood",tube:"Plain Gel Tube",col:"YELLOW",qty:"1 tube",vol:"5.0 mL",form:"PER-PAT 301",tat:"Rapid 1h / 3-5 working days",refLab:"Microbiology In-House",remarks:"Rapid test requires pathologist on-call grant; seal & maintain chain of custody if medicolegal."},
     {code:"STOOL C&S / SALMONELLA / VIBRIO CHOLERAE / OVA & CYST",name:"Stool Culture & Sensitivity, Salmonella/Vibrio & Ova/Cysts",scope:"IN",unit:"Medical Microbiology",specimen:"Fresh Stool / Rectal Swab",tube:"Stool Container with Scoop / Selenite F",col:"STERILE",qty:"1 container",vol:"1 g (Ova & Cyst 1-5 g)",form:"PER-PAT 301",tat:"2-5d (Ova & Cyst 3d)",refLab:"Microbiology In-House",remarks:"Well-formed hard stool rejected for C&S; include mucus/pus/blood if present."},
     {code:"URINE C&S",name:"Urine Culture & Sensitivity",scope:"IN",unit:"Medical Microbiology",specimen:"Urine",tube:"Boric Acid Container / Sterile Container",col:"STERILE",qty:"1 container",vol:"5.0 - 10.0 mL",form:"PER-PAT 301",tat:"2-5 days",refLab:"Microbiology In-House",remarks:"State collection time; do not exceed or go below boric acid indicator level; do not refrigerate boric acid urine."},
     {code:"ALLERGY (SPECIFIC / TOTAL IGE)",name:"Specific IgE & Total IgE",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood",tube:"Plain Gel Tube",col:"YELLOW",qty:"1 tube",vol:"5.0 mL",form:"IMR Allergy Request Form",tat:"10 days",refLab:"Allergy Unit, IMR",remarks:"Complete IMR allergy request form with clinical summary."},
     {code:"AMOEBIASIS / FILARIASIS / LEISHMANIASIS / SCHISTOSOMIASIS / TOXO",name:"Parasitology Send-Away Tests (Serology, Microscopy & PCR)",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood / Tissue / Scrapings / CSF",tube:"Plain Gel / EDTA / Sterile Container",col:"SPECIAL",qty:"1-2 tubes",vol:"2.0 - 5.0 mL",form:"PER-PAT 301 / IMR Parasitology Form",tat:"1-7 days",refLab:"Parasitology Unit, IMR / HSAJB / Hospital Sungai Buloh",remarks:"Filariasis blood/smear collected 10 PM-12 AM; Leishmaniasis PCR in ice; check specific referral lab requirements."},
     {code:"AUTOIMMUNE / CONNECTIVE TISSUE (ANA, ANCA, ENA, DSDNA, ANTI-CCP, APLA, TISSUE AB, SLA, MYOSITIS, SKIN AB)",name:"Autoimmune & Connective Tissue Panels",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood",tube:"Plain Gel Tube",col:"YELLOW",qty:"1 tube",vol:"Adult 5.0 mL (Paeds 1.5-3 mL)",form:"PER-PAT 301 / IMR Autoimmune Form",tat:"3-40 days",refLab:"HSAJB / Autoimmune Unit, IMR / Hospital Selayang",remarks:"ENA typically for ANA speckled positive; SLA requires prior Tissue Antibodies result attached; check specialist counter-sign rules."},
-    {code:"NEUROIMMUNOLOGY (AQ4, ANTI-GANGLLIOSIDE, NMDAR, PNS)",name:"Neuroimmunology Antibodies (AQ4, Anti-Ganglioside, NMDAR, PNS Panel)",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood and/or CSF",tube:"Plain Gel Tube & Bijou Bottle",col:"SPECIAL",qty:"1-2 containers",vol:"Blood 5.0 mL; CSF 1.0 mL",form:"IMR Autoimmune Request Form",tat:"7-14 days",refLab:"Autoimmune Unit, IMR",remarks:"Include clinical history and paired CSF/serum if requested."},
+    {code:"NEUROIMMUNOLOGY (AQ4, ANTI-GANGLIOSIDE, NMDAR, PNS)",name:"Neuroimmunology Antibodies (AQ4, Anti-Ganglioside, NMDAR, PNS Panel)",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood and/or CSF",tube:"Plain Gel Tube & Bijou Bottle",col:"SPECIAL",qty:"1-2 containers",vol:"Blood 5.0 mL; CSF 1.0 mL",form:"IMR Autoimmune Request Form",tat:"7-14 days",refLab:"Autoimmune Unit, IMR",remarks:"Include clinical history and paired CSF/serum if requested."},
     {code:"ASPERGILLUS GALACTOMANNAN / BETA-D-GLUCAN / CRYPTOCOCCAL AG",name:"Fungal Antigens (Aspergillus Galactomannan, Beta-D-Glucan, Cryptococcal Ag)",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood / CSF",tube:"Plain Gel Tube / Bijou Bottle",col:"SPECIAL",qty:"1 container",vol:"5.0 mL",form:"PER-PAT 301",tat:"2-5 days",refLab:"HSI Johor Bahru / Hospital Sungai Buloh / HSAJB",remarks:"Avoid hemolysis, icterus, or lipemia."},
     {code:"BARTONELLA / BORRELIA / BRUCELLA / COXIELLA / RICKETTSIA",name:"Zoonotic & Vector-Borne Serology / PCR",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood / Eschar Swab / Tissue",tube:"Plain Gel / EDTA / VTM / Sterile Container",col:"SPECIAL",qty:"1-3 tubes",vol:"2.0 - 5.0 mL",form:"PER-PAT 301 / IMR or MKAK Specific Forms",tat:"2-21 days",refLab:"Hospital Sungai Buloh / IMR / MKAJB / HSIJB",remarks:"Check specific form (Brucella, Rickettsia, MKAK) and consultation/acute-stage timing rules."},
-    {code:"BK VIRUS / CMV / EBV / HSV / VZV / MEASLES / RUBELLA / MUMPS / ENTEROVIRUS / HFMD / MERS-COV / MPOX / ZIKA",name:"Viral PCR, Isolation & Serology Send-Away Tests",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood / CSF / Swabs / Stool / Urine / Fluid / Tissue",tube:"EDTA / Plain Gel / Bijou / VTM / Sterile Container",col:"SPECIAL",qty:"Per test (1-3 tubes)",vol:"1.0 - 10.0 mL",form:"PER-PAT 301 / IMR Virology / MKAK Forms",tat:"1-35 days",refLab:"HSAJB / IMR / Hospital Sungai Buloh / HKL / MKAJB",remarks:"Many viral PCR/isolation samples require cold chain (2-8°C/ice), specific onset windows, or Microbiologist/Pathologist consultation."},
+    {code:"BK VIRUS / CMV / EBV / HSV / VZV / MEASLES / RUBELLA / MUMPS / ENTEROVIRUS / HFMD / MERS-COV / MPOX / ZIKA",name:"Viral PCR, Isolation & Serology Send-Away Tests",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood / CSF / Swabs / Stool / Urine / Fluid / Tissue",tube:"EDTA / Plain Gel / Bijou / VTM / Sterile Container",col:"SPECIAL",qty:"Per test (1-3 tubes)",vol:"1.0 - 10.0 mL",form:"PER-PAT 301 / IMR Virology / MKAK Forms",tat:"1-35 days",refLab:"HSAJB / IMR / Hospital Sungai Buloh / HKL / MKAJB",remarks:"Many viral PCR/isolation samples require cold chain (2-8 deg C / ice), specific onset windows, or Microbiologist/Pathologist consultation."},
     {code:"CHIKUNGUNYA / DENGUE PCR & SEROTYPE / JE / NIPAH",name:"Arbovirus & Encephalitis PCR / Serology",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood / CSF / Biopsy",tube:"Plain Gel / EDTA / Bijou / Sterile+VTM",col:"SPECIAL",qty:"1-3 tubes",vol:"1.0 - 5.0 mL",form:"PER-PAT 301 / Dengue & Flavivirus / IMR Virology / MKAK",tat:"1-10 days",refLab:"IMR / MKAJB / Hospital Sungai Buloh",remarks:"Dengue PCR/serotype typically for severe dengue/ICU or surveillance per protocol."},
-    {code:"CONVENTIONAL COVID-19 PCR / INFLUENZA PCR",name:"COVID-19 Conventional PCR & Influenza A/B/H1N1 PCR",scope:"OUT",unit:"Medical Microbiology",specimen:"OPS / NPS / Nasal or Throat Swab / ETT Aspirate",tube:"VTM / Sterile Container",col:"SPECIAL",qty:"1 swab/container",vol:"ETT 2.0-5.0 mL",form:"PER-PAT 301",tat:"24h / 1-3 working days",refLab:"HSAJB",remarks:"Keep chilled (2-8°C) and send promptly."},
-    {code:"GI PROTOZOA PCR / HELMINTHS",name:"GI Protozoa Multiplex PCR & Helminth Microscopy/Culture",scope:"OUT",unit:"Medical Microbiology",specimen:"Fresh Stool",tube:"Sterile Container",col:"STERILE",qty:"1 container",vol:"5 g",form:"PER-PAT 301",tat:"5 working days",refLab:"IKN (GI Protozoa PCR) / IMR (Helminths)",remarks:"GI Protozoa PCR: transport 2-8°C within 2 days (or -20°C within 1 month) and notify microbiology lab prior to sending."},
+    {code:"CONVENTIONAL COVID-19 PCR / INFLUENZA PCR",name:"COVID-19 Conventional PCR & Influenza A/B/H1N1 PCR",scope:"OUT",unit:"Medical Microbiology",specimen:"OPS / NPS / Nasal or Throat Swab / ETT Aspirate",tube:"VTM / Sterile Container",col:"SPECIAL",qty:"1 swab/container",vol:"ETT 2.0-5.0 mL",form:"PER-PAT 301",tat:"24h / 1-3 working days",refLab:"HSAJB",remarks:"Keep chilled (2-8 deg C) and send promptly."},
+    {code:"GI PROTOZOA PCR / HELMINTHS",name:"GI Protozoa Multiplex PCR & Helminth Microscopy/Culture",scope:"OUT",unit:"Medical Microbiology",specimen:"Fresh Stool",tube:"Sterile Container",col:"STERILE",qty:"1 container",vol:"5 g",form:"PER-PAT 301",tat:"5 working days",refLab:"IKN (GI Protozoa PCR) / IMR (Helminths)",remarks:"GI Protozoa PCR: transport 2-8 deg C within 2 days (or -20 deg C within 1 month) and notify microbiology lab prior to sending."},
     {code:"HBV DNA / HCV RNA / HCV GENOTYPING / HIV PCR & DRUG RESISTANCE",name:"Viral Load, Genotyping & HIV Neonatal/Confirmatory PCR",scope:"OUT",unit:"Medical Microbiology",specimen:"Blood",tube:"3x EDTA Tubes",col:"PURPLE",qty:"3 EDTA tubes",vol:"1.5 - 5.0 mL per tube",form:"PER-PAT 301 / HIV PCR / HIV Resistance Form",tat:"1-40 working days",refLab:"HSAJB / HKL / Virology Unit, IMR",remarks:"HCV genotyping requires specialist signature and HCV viral load >=1000 IU/mL or HCVcAg positive."},
     {code:"HLA TYPING / CROSSMATCH / ANTIBODY (PRA/DSA)",name:"HLA Typing, Crossmatch & HLA Antibody (PRA/DSA)",scope:"OUT",unit:"Medical Microbiology",specimen:"Fresh Blood (Patient & Donor)",tube:"EDTA / Plain / Sodium Heparin",col:"SPECIAL",qty:"Per test",vol:"6.0 - 18.0 mL",form:"IMR HLA Request Forms",tat:"10-20 days",refLab:"Transplantation Immunology Unit, IMR",remarks:"Strictly by prior appointment and notify serology lab upon booking and on dispatch day."},
     {code:"HPV DNA PCR",name:"Human Papillomavirus DNA PCR",scope:"OUT",unit:"Medical Microbiology",specimen:"Cervical Swab",tube:"Flexible Flocked Swab",col:"SPECIAL",qty:"1 swab",vol:"NA",form:"PER-PAT 301",tat:"14 days",refLab:"Institut Kanser Negara (IKN)",remarks:"Indicated for abnormal Pap/LBC, post-treatment follow-up for CIN2/3 or cervical cancer, or suspicious cervical lesion."},
@@ -398,19 +398,19 @@ window.HPSF_2025_DATA = {
     {code:"G6PD SCREENING (QUALITATIVE)",name:"G6PD Qualitative Screening (Fluorescent Spot Test)",scope:"IN",unit:"Hematology",specimen:"Blood Spot on Filter Paper",tube:"Filter Paper Card",col:"SPECIAL",qty:"1 card",vol:"Blood spot",form:"PER-PAT 301",tat:"6 hours",refLab:"Hematology In-House",remarks:"Allow blood spot to dry completely before sending."},
     {code:"KLEIHAUER TEST",name:"Kleihauer Test",scope:"IN",unit:"Hematology",specimen:"Maternal Blood + Cord Blood Control",tube:"EDTA",col:"PURPLE",qty:"1 tube (+ cord control)",vol:"2.0 - 3.0 mL",form:"PER-PAT 301",tat:"24 hours (Office hours)",refLab:"Hematology In-House",remarks:"Office hours only; requires Hematopathologist grant; collect from mother and arrange cord blood positive control."},
     {code:"MIXING TEST",name:"Coagulation Mixing Test",scope:"IN",unit:"Hematology",specimen:"Plasma / Blood",tube:"Buffered Sodium Citrate (3.2%)",col:"BLUE",qty:"2 tubes",vol:"1.8 - 2.7 mL to mark x2",form:"PER-PAT 301",tat:"24 hours (Office hours)",refLab:"Hematology In-House",remarks:"Office hours only; call Hematopathologist for appointment and send within 2 hours."},
-    {code:"PT / INR",name:"Prothrombin Time & INR",scope:"IN",unit:"Hematology",specimen:"Plasma / Blood",tube:"Buffered Sodium Citrate (3.2%)",col:"BLUE",qty:"1 tube",vol:"1.8 - 2.7 mL to mark",form:"PER-PAT 301",tat:"Routine 4h / STAT 1h",refLab:"Hematology In-House",remarks:"Fill to mark (9:1 ratio); invert gently 3-4x; send within 4 hours."},
+    {code:"PT / INR",name:"Prothrombin Time & INR",scope:"IN",unit:"Hematology",specimen:"Plasma / Blood",tube:"Buffered Sodium Citrate (3.2%)",col:"BLUE",qty:"1 tube",vol:"1.8 - 2.7 mL to mark",form:"PER-PAT 301",tat:"Routine 4h / STAT 1h",refLab:"Hematology In-House",remarks:"Fill precisely to mark (9:1 ratio); invert gently 3-4x; send within 4 hours."},
     {code:"RETICULOCYTE COUNT",name:"Reticulocyte Count",scope:"IN",unit:"Hematology",specimen:"Blood",tube:"EDTA",col:"PURPLE",qty:"1 tube",vol:"2 - 3 mL (Paed 0.5 mL)",form:"PER-PAT 301",tat:"Routine 4h / STAT 1h",refLab:"Hematology In-House",remarks:"Invert gently 8-10x; paediatric EDTA tube available."},
     {code:"THALASSEMIA / HB ANALYSIS / MOLECULAR",name:"Hb Analysis & Thalassemia / Globin DNA Studies",scope:"OUT",unit:"Hematology",specimen:"Blood",tube:"EDTA",col:"PURPLE",qty:"1 tube",vol:"Adult 2.5-3 mL; Paed 0.5 mL",form:"PER-PAT 301 / Thalassemia DNA Form",tat:"28 - 120 days",refLab:"HSAJB / HKL / CaRC IMR",remarks:"Attach recent FBC (within 3 months), Hb analysis details, and index case details if cascade screening."},
     {code:"CYTOGENETICS / LEUKEMIA / CML / AML / IPT / PNH / CD4-CD8 / VWF / FACTOR ASSAYS",name:"Specialized Hematology Send-Away Tests",scope:"OUT",unit:"Hematology",specimen:"Blood / Bone Marrow / Smears",tube:"EDTA / Sodium Citrate / Lithium Heparin / Sodium Heparin",col:"SPECIAL",qty:"1-5 tubes/slides per test",vol:"Per assay",form:"PER-PAT 301 / Molecular / Cytogenetic / Special Forms",tat:"5d - 6 months",refLab:"HSAJB / Hospital Ampang / HTA / CaRC IMR / Hospital Melaka / HSB Kedah",remarks:"Many assays require specialist request/grant, appointment, fresh transport within strict time windows, or paired FBC/FBP/factor results."},
     {code:"HISTOCHEMISTRY STAIN",name:"Special Histochemistry Stain",scope:"IN",unit:"Histopathology",specimen:"Surgical Specimen / Tissue Paraffin Block / Cell Block",tube:"10% Formalin / Paraffin Block",col:"SPECIAL",qty:"1 container/block",vol:"As collected",form:"PER-PAT 301 (2 copies)",tat:"Per histopathology schedule",refLab:"Histopathology In-House",remarks:"Office hours; submit with 2 copies of PER-PAT 301 and complete clinical details."},
     {code:"HPE SURGICAL SPECIMEN",name:"Histopathology Examination (Surgical Specimen)",scope:"IN",unit:"Histopathology",specimen:"Small or Large Tissue / Organ",tube:"10% Neutral Buffered Formalin (10% NBF)",col:"SPECIAL",qty:"1 container/specimen",vol:">= 20x tissue volume (20:1)",form:"PER-PAT 301 (2 copies)",tat:"Urgent 3 working days; Non-urgent 14 calendar days",refLab:"Histopathology In-House",remarks:"2 copies form; label container (not lid); tag margins/orientation if needed; do not incise large specimens except mastectomy per protocol."},
-    {code:"HPE BLOCK / CASSETTE",name:"Histopathology Examination — Tissue Cassette / Paraffin Block",scope:"IN",unit:"Histopathology",specimen:"Tissue Cassette / Paraffin Block",tube:"Cassette / Block Container",col:"SPECIAL",qty:"As submitted",vol:"As collected",form:"PER-PAT 301 (2 copies)",tat:"Urgent 3 working days; Non-urgent 14 calendar days",refLab:"Histopathology In-House",remarks:"Include accurate patient/clinical details and doctor in charge."},
+    {code:"HPE BLOCK / CASSETTE",name:"Histopathology Examination - Tissue Cassette / Paraffin Block",scope:"IN",unit:"Histopathology",specimen:"Tissue Cassette / Paraffin Block",tube:"Cassette / Block Container",col:"SPECIAL",qty:"As submitted",vol:"As collected",form:"PER-PAT 301 (2 copies)",tat:"Urgent 3 working days; Non-urgent 14 calendar days",refLab:"Histopathology In-House",remarks:"Include accurate patient/clinical details and doctor in charge."},
     {code:"IMMUNOFLUORESCENCE (RENAL / SKIN / DENTAL)",name:"Immunofluorescence Study (Renal, Skin, Soft Tissue / Dental)",scope:"IN",unit:"Histopathology",specimen:"Fresh Biopsy Tissue",tube:"Container with PBS / Saline-Soaked Gauze in Ice Box",col:"SPECIAL",qty:"1 container",vol:"As collected",form:"PER-PAT 301 (2 copies)",tat:"14 calendar days",refLab:"Histopathology In-House",remarks:"Send FRESH without formalin in ice box with ice pack; include DEJ for skin or glomeruli for renal biopsy."},
     {code:"INTRAOPERATIVE FROZEN SECTION",name:"Intraoperative Frozen Section",scope:"IN",unit:"Histopathology",specimen:"Fresh Tissue",tube:"Universal Container in Ice Box",col:"SPECIAL",qty:"1 container",vol:"As collected",form:"Frozen Section Request Form (MK-HPSF-PAT-AP 07/1)",tat:"30 minutes after receipt",refLab:"Histopathology In-House",remarks:"Book >=24h ahead with pathologist on-call; send FRESH (no formalin) with ice pack via MO; not for TB/HIV."},
     {code:"IMMUNOHISTOCHEMISTRY (IN-HOUSE & SEND-AWAY)",name:"Immunohistochemistry Stain (In-House & HKL Send-Away)",scope:"IN",unit:"Histopathology",specimen:"Tissue / Paraffin Block / 5x Unstained Slides",tube:"10% Formalin / Block / Slide Mailer",col:"SPECIAL",qty:"As required",vol:"5 unstained slides if send-away",form:"PER-PAT 301 / IHC & Histochemistry Form",tat:"14 calendar days",refLab:"Histopathology In-House / Patologi Anatomi HKL",remarks:"Follow unit request rules and attach relevant HPE/clinical details."},
     {code:"MOLECULAR HISTOPATHOLOGY / FISH HER2 / GENE PANELS",name:"FISH HER2, Neuropathology, Soft Tissue, Lymphoma & Molecular Gene Panels",scope:"OUT",unit:"Histopathology",specimen:"Paraffin Block / H&E & Unstained Slides / Tissue Ribbons",tube:"Block / Slide Box / Sterile Container",col:"SPECIAL",qty:"Per assay",vol:"1 block + H&E or 5 unstained slides / 5-10 ribbons",form:"Molecular / Cytogenetic / Mycology / Bacteriology Forms + HPE Report",tat:"14 - 90 calendar days",refLab:"HKL / Hospital Tunku Azizah (HTA) / IMR",remarks:"Attach copy of patient HPE report and required molecular/genetic forms."},
     {code:"MUSCLE BIOPSY (FRESH)",name:"Muscle Biopsy",scope:"OUT",unit:"Histopathology",specimen:"Fresh Muscle Cylinder",tube:"Dry Clean Bottle / Foil in Ice Box",col:"SPECIAL",qty:"1 specimen",vol:"0.5 x 1 cm cylinder",form:"PER-PAT 301",tat:"30 calendar days",refLab:"Patologi Anatomi HKL",remarks:"By appointment; send FRESH in dry clean bottle/foil (do not put in saline or formalin; do not stretch on gauze) in ice box (<=2 ice packs)."},
-    {code:"ASCITES / BAL / BODY FLUID / CSF / EYE / VITREOUS / URINE / SPUTUM CYTOLOGY",name:"Non-Gynaecological Exfoliative Cytology",scope:"IN",unit:"Cytology",specimen:"Fluid / Sputum / Urine",tube:"Sterile Container / Bijou Bottle",col:"STERILE",qty:"1 container",vol:"Effusion 50-75 mL ideal; Urine 50-100 mL mid-morning",form:"PER-PAT 301 (2 copies)",tat:"Urgent 3 working days; Non-urgent 14 calendar days",refLab:"Cytology In-House",remarks:"2 copies form; send immediately or refrigerate at 2-8°C (do not freeze); after-hours fluids stored at main counter."},
+    {code:"ASCITES / BAL / BODY FLUID / CSF / EYE / VITREOUS / URINE / SPUTUM CYTOLOGY",name:"Non-Gynaecological Exfoliative Cytology",scope:"IN",unit:"Cytology",specimen:"Fluid / Sputum / Urine",tube:"Sterile Container / Bijou Bottle",col:"STERILE",qty:"1 container",vol:"Effusion 50-75 mL ideal; Urine 50-100 mL mid-morning",form:"PER-PAT 301 (2 copies)",tat:"Urgent 3 working days; Non-urgent 14 calendar days",refLab:"Cytology In-House",remarks:"2 copies form; send immediately or refrigerate at 2-8 deg C (do not freeze); after-hours fluids stored at main counter."},
     {code:"BRONCHIAL BRUSHING / NIPPLE DISCHARGE CYTOLOGY",name:"Bronchial Brushing & Nipple Discharge Cytology",scope:"IN",unit:"Cytology",specimen:"Smears on Glass Slides",tube:"Slides in 95% Ethyl Alcohol",col:"SPECIAL",qty:"Min 2 slides",vol:"Smears",form:"PER-PAT 301 (2 copies)",tat:"Urgent 3 working days; Non-urgent 14 calendar days",refLab:"Cytology In-House",remarks:"Fix smeared slides in 95% ethyl alcohol; 2 copies of PER-PAT 301 required."},
     {code:"FNAC",name:"Fine Needle Aspiration Cytology",scope:"IN",unit:"Cytology",specimen:"Direct Smears",tube:"Glass Slides",col:"SPECIAL",qty:"Direct smears",vol:"Aspirate smears",form:"PER-PAT 301 (2 copies)",tat:"Urgent 3 working days; Non-urgent 14 calendar days",refLab:"Cytology In-House",remarks:"By appointment (SOPD palpation clinic or ultrasound/CT guided); specify exact lump site & obtain written consent."},
     {code:"PAP SMEAR (LBC / CONVENTIONAL)",name:"Gynaecological Pap Smear (SurePath LBC & Conventional)",scope:"IN",unit:"Cytology",specimen:"Cervical / Vaginal Smear",tube:"BD SurePath Vial / Glass Slide",col:"SPECIAL",qty:"1 vial or 1 slide",vol:"Cervical/vaginal smear",form:"PS 1/98 (Pindaan 2019)",tat:"14 calendar days",refLab:"Cytology In-House / HSAJB",remarks:"Non-lubricated speculum; avoid Cervex-Brush after first 10 weeks pregnancy; fix slide in 95% alcohol (>=15 min) or detach brush head into SurePath vial."},
@@ -445,4 +445,113 @@ window.HPSF_2025_DATA = {
       ["Sodium Citrate (3.2%)", "1.8 - 2.7 mL to mark", "Gently 3-4x", "Coagulation profile (PT/INR/APTT), D-Dimer, Fibrinogen, Mixing test"],
       ["Plain Tube Without Gel", "3 - 5 mL (Paed 0.5-1 mL)", "Gently 6-8x", "TDM (valproate, phenytoin, carbamazepine, gentamicin, vancomycin, digoxin, PCM), selected send-away"],
       ["Plain Tube With Gel", "3 - 5 mL (Paed 0.5-1 mL)", "Gently 8-10x", "Endocrine/hormones, tumour markers, CRP, C3/C4, serology/virology"],
-      ["Lithium Heparin", "3 mL (Paed 0.5-1 mL)", "Gently 8-10
+      ["Lithium Heparin", "3 mL (Paed 0.5-1 mL)", "Gently 8-10x", "Routine biochemistry panels (BUSE/RP, LFT, lipid, Ca/Mg/PO4, CK, LDH, amylase, hs-Troponin I)"],
+      ["K2 EDTA", "2 - 3 mL (Paed 0.5 mL)", "Gently 8-10x", "FBC, Reticulocytes, FBP, ESR (separate form), HbA1c, Ammonia (on ice), Blood Bank"],
+      ["Sodium Fluoride / Potassium Oxalate", "2 mL", "Gently 8-10x", "Glucose (FBS/RBS/2HPP/OGTT), Lactate"]
+    ],
+    containers: [
+      ["Blood Culture Vials", "Aerobic, Anaerobic, Peds Plus/F, Myco/F Lytic", "Blood / BMA; draw first upright, do not cover barcode"],
+      ["Sterile / Universal Container", "Screw-cap sterile / yellow cap", "Urine, body fluids, sputum, tissue/swabs/mycology/PCR"],
+      ["Boric Acid Urine Container", "Universal with boric acid preservative", "Urine C&S; fill to indicator line, send <4h, do not refrigerate"],
+      ["Stool Container", "Container with spoon", "Fresh stool for C&S, ova/cysts, rota/adeno, C. difficile, FOB"],
+      ["Bijou Bottle", "Small sterile container", "CSF C&S/FEME/cytology/PCR; send immediately, do not refrigerate"],
+      ["24-Hour Urine Container", "Plain or with thymol / boric acid / 25% HCl", "Timed 24h urine collections (discard first void at start time)"],
+      ["Heparinized Syringe", "2 mL pre-heparinized syringe + stopper", "Blood gases (ABG/VBG); expel air, cap, ice bath, send immediately"],
+      ["BD SurePath / 95% Alcohol Slides", "SurePath vial or glass slides", "Cervical Pap smear (LBC or conventional fixed in 95% alcohol >=15 min)"],
+      ["10% Neutral Buffered Formalin / Ice Box", "Formalin pot or fresh container on ice", "Routine HPE (>=20:1 formalin) vs. frozen section / IF / muscle biopsy on ice"]
+    ],
+    rejectionCriteria: [
+      ["Sample", "Sampel lisis (hemolysis), clotted, tidak cukup (insufficient), overfilled/underfilled, suhu tidak sesuai (no cold chain), tidak label (unlabelled), salah bekas (wrong container), bekas kosong, tiada sampel, leaking, long standing"],
+      ["Patient & Form", "Tiada nama, tiada/tidak lengkap/tidak jelas No. KP, nama & KP tidak sepadan, tiada umur/tarikh lahir, borang & sampel tidak sepadan, salah borang, tiada tanda tangan/cop doktor, tiada tanda tangan pakar"],
+      ["Source, Logistics & Clinical", "Wad tidak dinyatakan/jelas, masa penghantaran tidak sesuai, tidak menggunakan beg biohazard, tiada diagnosis/clinical history, double request, ujian tidak ditawarkan, request tidak dinyatakan/not indicated, tercemar / query contamination"]
+    ]
+  },
+  bloodRanges: {
+    fbcAdult: [
+      ["TRBC (10^6/uL)", "4.50 - 5.50", "3.80 - 4.80"],
+      ["Haemoglobin (g/dL)", "13.0 - 17.0", "12.0 - 15.0"],
+      ["PCV / Haematocrit (%)", "40.0 - 50.0", "36.0 - 46.0"],
+      ["MCV (fL)", "83.0 - 101.0", "83.0 - 101.0"],
+      ["MCH (pg)", "27.0 - 32.0", "27.0 - 32.0"],
+      ["MCHC (g/dL)", "31.5 - 34.5", "31.5 - 34.5"],
+      ["RDW-SD / RDW-CV", "39.0-46.0 / 11.6-14.0%", "39.0-46.0 / 11.6-14.0%"],
+      ["Platelet Count (10^3/uL)", "150 - 410", "150 - 410"],
+      ["MPV (fL)", "8.9 - 11.9", "8.9 - 11.9"],
+      ["TWBC (10^3/uL)", "4.00 - 10.00", "4.00 - 10.00"],
+      ["Differential %", "Neu 40-80; IG 0.10-0.60; Eos 1-6; Bas <2.0; Lym 20-40; Mon 2-10; IPF 1.0-7.3", "Same adult ranges"],
+      ["Differential # (10^3/uL)", "Neu 2.00-7.00; Eos 0.02-0.50; Bas 0.02-0.10; Lym 1.00-3.00; Mon 0.20-1.00; IG 0.00-0.04 (10^9/L)", "Same adult ranges"],
+      ["Reticulocytes / PT / APTT / Fib / D-Dimer / ESR", "Retics 0.50-2.50% (0.050-0.100); PT 9.2-11.6 s; APTT 24.1-34.4 s; Fib 1.8-3.5 g/L; D-Dimer <0.5 ug/mL; ESR M 4-14, F 6-20 (Gen 4-20) mm/hr", "Same ranges"]
+    ],
+    fbcPaediatric: [
+      ["1 Day", "TRBC 4.00-6.00; HGB 14.0-22.0; PCV 45.0-75.0; MCV 100.0-120.0; MCH 31-37; MCHC 30-36; PLT 100-450; TWBC 10.00-26.00"],
+      ["3 Days", "TRBC 4.00-6.60; HGB 15.0-21.0; PCV 45.0-67.0; MCV 92.0-118.0; MCH 31-37; MCHC 29-37; PLT 210-500; TWBC 7.00-23.00"],
+      ["7 Days", "TRBC 3.90-6.30; HGB 17.1-17.9; PCV 42.0-66.0; MCV 88.0-126.0; MCH 31-37; MCHC 28-38; PLT 160-500; TWBC 6.00-22.00"],
+      ["14 Days", "TRBC 3.60-6.20; HGB 16.1-16.9; PCV 31.0-71.0; MCV 86.0-124.0; MCH 31-37; MCHC 28-38; PLT 170-500; TWBC 6.00-22.00"],
+      ["1 Month", "TRBC 3.00-5.40; HGB 11.5-16.5; PCV 33.0-53.0; MCV 92.0-116.0; MCH 30-36; MCHC 29-37; PLT 200-500; TWBC 5.00-19.00"],
+      ["3 Months", "TRBC 3.10-4.30; HGB 9.4-13.0; PCV 28.0-42.0; MCV 87.0-103.0; MCH 27-33; MCHC 28.5-35.5; PLT 210-650; TWBC 5.00-15.00"],
+      ["6 Months", "TRBC 4.10-5.30; HGB 11.1-14.1; PCV 30.0-40.0; MCV 68.0-84.0; MCH 24-30; MCHC 30-36; PLT 200-550; TWBC 6.00-18.00"],
+      ["2 Years", "TRBC 3.90-5.10; HGB 11.1-14.1; PCV 30.0-38.0; MCV 72.0-84.0; MCH 25-29; MCHC 32-36; PLT 200-550; TWBC 6.00-17.00"],
+      ["6 Years", "TRBC 4.00-5.20; HGB 11.0-14.0; PCV 34.0-40.0; MCV 75.0-87.0; MCH 24-30; MCHC 31-37; PLT 200-490; TWBC 5.00-15.00"],
+      ["12 Years", "TRBC 4.00-5.20; HGB 11.5-15.5; PCV 35.0-45.0; MCV 77.0-95.0; MCH 25-33; MCHC 31-37; PLT 170-450; TWBC 5.00-13.00"]
+    ],
+    chemBlood: [
+      ["Sodium (Serum)", "136 - 146 mmol/L"],
+      ["Potassium (Serum)", "3.5 - 5.1 mmol/L"],
+      ["Chloride (Serum)", "101 - 109 mmol/L"],
+      ["Urea (Serum)", "Adult 2.8-7.2; Newborn 1.4-4.3; Infant/Child 1.8-6.4 mmol/L"],
+      ["Creatinine (Serum)", "Male 59-104; Female 45-84; Neonate 27-87; Infant 14-34; Child 23-68 umol/L"],
+      ["Calcium (Serum)", "Adult 2.20-2.65; 0-10d 1.90-2.60; 10d-24m 2.25-2.75; 2-12y 2.20-2.70 mmol/L"],
+      ["Magnesium (Serum)", "Male 0.73 - 1.06; Female 0.77 - 1.03 mmol/L"],
+      ["Phosphate, Inorganic (Serum)", "Adult 0.81 - 1.45; Children (0d-12y) 1.29 - 2.26 mmol/L"],
+      ["ALT / AST", "Adult Male <50, Female <35 U/L (ALT newborn/infant 13-45; AST newborn 25-75, infant 15-60 U/L)"],
+      ["ALP", "Adult Male 43 - 115; Female 33 - 98 U/L"],
+      ["Bilirubin Total / Direct", "Total <=21 umol/L (0-1d 24-149; 1-2d 58-197; 3-5d 26-205); Direct <=3.4 umol/L"],
+      ["Albumin / Total Protein", "Albumin 35-52 g/L (newborn 0-4d 28-44); Total Protein 66-83 g/L (child 1-18y 57-80; newborn 1-30d 41-63)"],
+      ["CRP / hs-Troponin I", "CRP <5 mg/L; hs-Troponin I <17.5 ng/L at 99th percentile URL"],
+      ["Iron / UIBC / TIBC", "Iron Male 70-180, Female 60-180 (newborn 100-250, infant 40-100, child 50-120 ug/dL); UIBC 155-355; TIBC 240-450 ug/dL"],
+      ["Cholesterol / TG / HDL / LDL-C", "Chol <5.2; TG <1.7; HDL <1.03 low (>=1.55 high); LDL-C <2.6 optimal mmol/L"],
+      ["Lactate / Ammonia", "Lactate 0.5 - 2.2 mmol/L; Ammonia 18 - 72 umol/L"],
+      ["Blood Gases (Reference Table)", "pH 7.35-7.45; pCO2 35-48 mmHg; pO2 83-108 mmHg; Na 136-146; K 3.5-4.5; Ca++ 1.15-1.5; Glu 3.3-5.3; Lac 0.5-2.2; Hct 35-51%; HCO3 18-23; TCO2 22-29; BE -2.0 to +3.0; SO2 95-98%; THb 11.7-17.4 g/dL"],
+      ["HbA1c", "Normal <5.6% (38 mmol/mol); Pre-DM 5.6-6.2%; DM >=6.3% (45 mmol/mol); Target <=6.5%"]
+    ]
+  },
+  criticalAndOps: {
+    fbcCritical: [
+      ["Haemoglobin", "< 6.0 g/dL", "> 19.0 g/dL", "< 8.0 g/dL", "> 20.0 g/dL"],
+      ["Haematocrit", "< 20%", "> 60%", "< 25%", "> 40%"],
+      ["Platelet Count", "< 20 x10^3/uL", "> 1000 x10^3/uL", "< 50 x10^3/uL", "> 1000 x10^3/uL"],
+      ["TWBC", "N/A", "N/A", "< 2.0 x10^3/uL", "> 50 x10^3/uL"]
+    ],
+    chemCritical: [
+      ["Potassium", "< 2.8 or > 6.0 mmol/L", "< 2.8 or > 6.0 mmol/L"],
+      ["Sodium", "< 125 or > 155 mmol/L", "< 125 or > 155 mmol/L"],
+      ["Glucose", "< 2.8 or > 20.0 mmol/L", "CSF-Glucose < 1.6 mmol/L"],
+      ["Calcium", "< 1.5 or > 3.0 mmol/L", "< 1.7 or > 3.1 mmol/L"],
+      ["Magnesium", "< 0.41 or > 2.0 mmol/L", "< 0.5 or > 1.8 mmol/L"],
+      ["Phosphate", "< 0.32 or > 2.87 mmol/L", "< 0.4 or > 2.8 mmol/L"],
+      ["Lactate", "> 5.0 mmol/L", "> 3.0 mmol/L"],
+      ["Blood Gases", "pH <7.2 or >7.55; pO2 <7.8 kPa; pCO2 >9.3 kPa", "pH >7.60; pO2 <5.85 or >16.2 kPa; pCO2 <2.6 or >9.1 kPa"],
+      ["Other Criticals", "CK > 5000 U/L", "Creatinine >330; Uric Acid >500 umol/L; Urea >19.0 mmol/L; Neonate Bilirubin >300 umol/L; CSF-Protein >0.87 g/L"]
+    ],
+    receiptSchedule: [
+      ["Inpatient Routine", "1st: 08:30H; 2nd: 11:30H; 3rd: 14:30H (not exceeding 15:30H)", "Same-day routine processing; urgent/STAT sent promptly"],
+      ["Outpatient Clinics", "1st: 09:00H - 12:30H; 2nd: 14:00H - 16:00H", "Collected at Blood Collecting Centre on appointment"],
+      ["Service Hours", "Chem Path / Haem / Micro / Transfusion: 24-hour service; Histo & Cytology: Office hours", "After-hours body fluid cytology/HPE stored per unit policy"]
+    ]
+  },
+  transfusion: {
+    msbos: [
+      ["General Surgery", "GSH: Inguinal hernia, hiatus hernia (abd), mastectomy, cholecystectomy, thyroidectomy, small bowel resection, laparotomy, varicose vein, colostomy closure", "GXM: 4 pints (APR/AR/Whipple); 3 pints (hepatectomy); 2 pints (gastrectomy/perforated viscus/splenectomy); hemicolectomy 1-2 pints*; intra-abdominal injury 2-4 pints*"],
+      ["Obstetric & Gynaecology", "GSH: LSCS, suction & curettage/D&C, hysterectomy, TAHBSO, laparoscopic cystectomy, myomectomy, laparotomy", "GXM: 2 pints (LSCS placenta previa, molar pregnancy, ectopic laparotomy, severe endometriosis hysterectomy, Wertheim hysterectomy)"],
+      ["Orthopaedic", "GSH: Amputation AK/BK, arthroscopic repair, ORIF, bone grafting, GA debridement, hemiarthroplasty, DHS, discectomy", "GXM: 2 pints (THR, TKR*, THR/TKR revision, bone tumour resection*, plating femur, proximal femoral nailing); spinal fusion 2-4 pints*"],
+      ["Otorhinolaryngology (ORL)", "GSH: Laryngectomy, parotidectomy, submandibulectomy", "GXM: 2 pints (neck dissection, maxillectomy, mandibulectomy, glossectomy)"]
+    ],
+    bloodProductRules: [
+      ["GSH (Group, Screen & Hold)", "K2 EDTA 2-3 mL; kept 48 hours unless extended by TMS grant; TAT 2h"],
+      ["GXM (Group & Crossmatch)", "K2 EDTA 2-3 mL; requires MO code & collector signature; TAT 3-4h routine, 2h semi-urgent with grant"],
+      ["Emergency Saline GXM / Safe O", "Safe O (Group O unmatched) STAT; Saline GXM ~30 min; requires code / blood bank MO call"],
+      ["Platelet / FFP / Cryoprecipitate", "TAT ~30 min (FFP & cryo require thawing time); follow clinical transfusion request rules"],
+      ["Transfusion Reaction", "Post-Tx Sample 1 (immediate) & Sample 2 (24h); send EDTA, urine, blood bag/set & forms (BTS/TR/2/2016) to blood bank"]
+    ]
+  }
+};
