@@ -2553,14 +2553,14 @@ window.HPSF_2025_DATA = {
       "scope": "IN",
       "unit": "Hematology",
       "specimen": "Blood",
-      "tube": "EDTA (Separate)",
-      "col": "PURPLE",
+      "tube": "Dedicated ESR Tube (Separate from Routine EDTA)",
+      "col": "SPECIAL",
       "qty": "1",
       "vol": "2 - 3 mL",
       "form": "PER-PAT-301",
       "tat": "24 hours",
       "refLab": "Hematology In-House",
-      "remarks": "Send separately from other tests with its own request form within 4 hours."
+      "remarks": "Use dedicated/separate ESR tube (do not share routine EDTA tube); send separately with its own request form within 4 hours; paediatric EDTA tube not available."
     },
     {
       "code": "FIBRINOGEN",
