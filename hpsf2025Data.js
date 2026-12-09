@@ -42,7 +42,7 @@ window.HPSF_2025_DATA = {
       "sizeHint": "13x75 mm tube (smaller paed microtainer where applicable)",
       "additive": "Dipotassium / tripotassium EDTA anticoagulant",
       "mixRule": "Invert gently 8-10 times immediately; do not shake",
-      "howToSpot": "Purple/lavender stopper; used for FBC, retics, FBP, ESR (separate form), HbA1c, ammonia (on ice), molecular & transfusion."
+      "howToSpot": "Purple/lavender stopper; used for FBC, retics, FBP, HbA1c, ammonia (on ice), molecular & transfusion."
     },
     "BLUE": {
       "key": "BLUE",
@@ -82,6 +82,19 @@ window.HPSF_2025_DATA = {
       "additive": "No gel separator (plain / clot tube)",
       "mixRule": "Invert gently 6-8 times; never shake",
       "howToSpot": "Red/plain stopper without gel barrier; used for TDM drugs (valproate, phenytoin, carbamazepine, gentamicin, vancomycin, digoxin, PCM)."
+    },
+    "ESR": {
+      "key": "ESR",
+      "short": "ESR (Black Cap)",
+      "name": "Dedicated Long Thin ESR Tube (Black Cap)",
+      "capColor": "#111827",
+      "capLabel": "Black Cap (Long Thin ESR Tube)",
+      "bodyTint": "#f9fafb",
+      "shape": "esr",
+      "sizeHint": "Long thin tube with black cap (separate from routine EDTA)",
+      "additive": "Dedicated ESR tube (separate from routine EDTA tube)",
+      "mixRule": "Send separately from other tests with its own request form within 4 hours",
+      "howToSpot": "Long thin ESR tube with black cap; distinct from routine purple-cap EDTA tube."
     },
     "STERILE": {
       "key": "STERILE",
@@ -2587,14 +2600,14 @@ window.HPSF_2025_DATA = {
       "scope": "IN",
       "unit": "Hematology",
       "specimen": "Blood",
-      "tube": "Dedicated ESR Tube (Separate from Routine EDTA)",
-      "col": "SPECIAL",
+      "tube": "Long Thin ESR Tube (Black Cap)",
+      "col": "ESR",
       "qty": "1",
       "vol": "2 - 3 mL",
       "form": "PER-PAT-301",
       "tat": "24 hours",
       "refLab": "Hematology In-House",
-      "remarks": "Dedicated/separate ESR tube (not routine EDTA tube); send separately with its own request form within 4 hours; paediatric EDTA tube not available."
+      "remarks": "Dedicated long thin ESR tube with black cap (separate from routine EDTA tube); send separately with its own request form within 4 hours."
     },
     {
       "code": "FIBRINOGEN",
@@ -2849,7 +2862,8 @@ window.HPSF_2025_DATA = {
       "form": "PER-PAT-301",
       "tat": "Per histopathology schedule",
       "refLab": "Histo / Cytology",
-      "remarks": ""
+      "remarks": "",
+      "requiresLocation": true
     },
     {
       "code": "HPE SURGICAL SPECIMEN",
@@ -2864,7 +2878,8 @@ window.HPSF_2025_DATA = {
       "form": "PER-PAT-301",
       "tat": "Urgent 3 working days; Non-urgent 14 calendar days",
       "refLab": "Histo / Cytology",
-      "remarks": ""
+      "remarks": "",
+      "requiresLocation": true
     },
     {
       "code": "HPE BLOCK",
@@ -2879,7 +2894,8 @@ window.HPSF_2025_DATA = {
       "form": "PER-PAT-301",
       "tat": "Urgent 3 working days; Non-urgent 14 calendar days",
       "refLab": "Histo / Cytology",
-      "remarks": ""
+      "remarks": "",
+      "requiresLocation": true
     },
     {
       "code": "IMMUNOFLUORESCENCE",
@@ -2894,7 +2910,8 @@ window.HPSF_2025_DATA = {
       "form": "PER-PAT-301",
       "tat": "14 calendar days",
       "refLab": "Histo / Cytology",
-      "remarks": ""
+      "remarks": "",
+      "requiresLocation": true
     },
     {
       "code": "FROZEN SECTION",
@@ -2909,7 +2926,8 @@ window.HPSF_2025_DATA = {
       "form": "PER-PAT-301",
       "tat": "30 minutes after receiving sample",
       "refLab": "Histo / Cytology",
-      "remarks": ""
+      "remarks": "",
+      "requiresLocation": true
     },
     {
       "code": "IMMUNOHISTOCHEMISTRY (IN-HOUSE)",
@@ -2924,7 +2942,8 @@ window.HPSF_2025_DATA = {
       "form": "PER-PAT-301",
       "tat": "Per histopathology schedule",
       "refLab": "Histo / Cytology",
-      "remarks": ""
+      "remarks": "",
+      "requiresLocation": true
     },
     {
       "code": "FLUID / WASH / BAL / CSF / EYE / URINE / SPUTUM CYTOLOGY",
@@ -2939,7 +2958,8 @@ window.HPSF_2025_DATA = {
       "form": "PER PAT 301 (Duplicated form)",
       "tat": "Non-urgent: 14 working days; Urgent: 3 working days",
       "refLab": "Histo / Cytology",
-      "remarks": "Send immediately; fix/refrigerate at 4 deg C if delay anticipated (do not freeze)."
+      "remarks": "Send immediately; fix/refrigerate at 4 deg C if delay anticipated (do not freeze).",
+      "requiresLocation": true
     },
     {
       "code": "BRUSHING / NIPPLE / FNAC / PAP / SFA",
@@ -2954,7 +2974,8 @@ window.HPSF_2025_DATA = {
       "form": "PER PAT 301 (Duplicated) / PS 1/98 (Pindaan 2019)",
       "tat": "14 working days (Urgent 3d for non-Pap/SFA)",
       "refLab": "Histo / Cytology",
-      "remarks": "SFA by appointment every Tuesday, deliver early morning within 1 hour."
+      "remarks": "SFA by appointment every Tuesday, deliver early morning within 1 hour.",
+      "requiresLocation": true
     },
     {
       "code": "IHC & FISH HER2",
@@ -2969,7 +2990,8 @@ window.HPSF_2025_DATA = {
       "form": "IHC & Histochemistry Form / Referral Letter",
       "tat": "14 calendar days (Patologi Anatomi HKL)",
       "refLab": "External Referral Lab",
-      "remarks": "FISH HER2 is reflex testing when IHC HER2 is equivocal (2+)."
+      "remarks": "FISH HER2 is reflex testing when IHC HER2 is equivocal (2+).",
+      "requiresLocation": true
     },
     {
       "code": "NEUROPATHOLOGY / SOFT TISSUE / LYMPHOMA / GENE PANELS",
@@ -2984,7 +3006,8 @@ window.HPSF_2025_DATA = {
       "form": "Molecular / Cytogenetic Form (HTA/PAT/GEN/PK-01-01 or 02)",
       "tat": "30 - 90 calendar days (HKL / HTA)",
       "refLab": "External Referral Lab",
-      "remarks": "Attach copy of patient HPE report."
+      "remarks": "Attach copy of patient HPE report.",
+      "requiresLocation": true
     },
     {
       "code": "TISSUE PCR & MUSCLE BIOPSY",
@@ -2999,7 +3022,8 @@ window.HPSF_2025_DATA = {
       "form": "IMR Myco/Lepto/TBIS 20C / PER-PAT-301",
       "tat": "30 calendar days (IMR / HKL)",
       "refLab": "External Referral Lab",
-      "remarks": "Muscle biopsy by appointment."
+      "remarks": "Muscle biopsy by appointment.",
+      "requiresLocation": true
     },
     {
       "code": "SOFT TISSUE DENTAL HPE & LBC PROCESSING",
@@ -3014,7 +3038,8 @@ window.HPSF_2025_DATA = {
       "form": "PER-PAT-301 / PS 1/98 (Pindaan 2019)",
       "tat": "5-14 working/calendar days (HSAJB)",
       "refLab": "External Referral Lab",
-      "remarks": ""
+      "remarks": "",
+      "requiresLocation": true
     },
     {
       "code": "ABO & RHD GROUPING",
