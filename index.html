@@ -14,10 +14,10 @@
   <h2>HPSF Pathology Reference Dataset</h2>
   <p>Reference feed for the Hospital Segamat MPIS overlay tool, sourced from the HPSF Pathology Service Handbook (9th Edition, 2025) - List of Tests.</p>
   <div class="card">
-    <p><strong>Dataset Script URL:</strong> <code>https://masterbull91.github.io/HPSF-Patho/hpsf2025Data.js?v=2025.7</code></p>
+    <p><strong>Dataset Script URL:</strong> <code>https://masterbull91.github.io/HPSF-Patho/hpsf2025Data.js?v=2025.8</code></p>
     <p><strong>Total Indexed Tests:</strong> <span id="cnt">Loading...</span></p>
   </div>
-  <script src="./hpsf2025Data.js?v=2025.7"></script>
+  <script src="./hpsf2025Data.js?v=2025.8"></script>
   <script>
     if (window.HPSF_2025_DATA && Array.isArray(window.HPSF_2025_DATA.tests)) {
       document.getElementById("cnt").textContent = window.HPSF_2025_DATA.tests.length + " test entries across " + window.HPSF_2025_DATA.categories.length + " groups";
