@@ -112,9 +112,13 @@ window.HPSF_2025_DATA = {
   },
   "categories": [
     {
-      "id": "CHEM_IN",
-      "label": "Chem Path - In-House",
+      "id": "CHEMICAL_PATHOLOGY",
+      "label": "Chemical Pathology",
       "items": [
+        "CA / MG / PO4",
+        "LIPID PROFILE",
+        "LFT",
+        "RP / BUSE",
         "ACETAMINOPHEN / PARACETAMOL",
         "ALT",
         "ALBUMIN",
@@ -184,13 +188,7 @@ window.HPSF_2025_DATA = {
         "URINE ELECTROLYTES / 24H URINE",
         "VALPROIC ACID",
         "VANCOMYCIN",
-        "VITAMIN B12"
-      ]
-    },
-    {
-      "id": "CHEM_OUT",
-      "label": "Chem Path - Send-Away",
-      "items": [
+        "VITAMIN B12",
         "A1-ACID GLYCOPROTEIN",
         "A2-MACROGLOBULIN",
         "5-HIAA (24H URINE)",
@@ -227,8 +225,8 @@ window.HPSF_2025_DATA = {
       ]
     },
     {
-      "id": "MICRO_IN",
-      "label": "Microbiology - In-House",
+      "id": "MEDICAL_MICROBIOLOGY",
+      "label": "Medical Microbiology",
       "items": [
         "AFB DIRECT SMEAR",
         "ALERT ORGANISM (CRE/VRE/MRSA)",
@@ -256,13 +254,7 @@ window.HPSF_2025_DATA = {
         "ROTA / ADENOVIRUS STOOL AG",
         "RPR / SYPHILIS RAPID / TPPA",
         "STOOL C&S / SALMONELLA / VIBRIO / OVA",
-        "URINE C&S"
-      ]
-    },
-    {
-      "id": "MICRO_OUT",
-      "label": "Microbiology - Send-Away",
-      "items": [
+        "URINE C&S",
         "(1,3)-BETA-D-GLUCAN",
         "ACANTHAMOEBA / NAEGLERIA",
         "ALLERGY IGE",
@@ -278,8 +270,8 @@ window.HPSF_2025_DATA = {
       ]
     },
     {
-      "id": "HAEM_ALL",
-      "label": "Hematology & Coag",
+      "id": "HEMATOLOGY___COAGULATION",
+      "label": "Hematology & Coagulation",
       "items": [
         "APTT",
         "BMA",
@@ -293,13 +285,7 @@ window.HPSF_2025_DATA = {
         "KLEIHAUER TEST",
         "MIXING TEST",
         "PT / INR",
-        "RETICULOCYTE COUNT"
-      ]
-    },
-    {
-      "id": "HAEM_OUT",
-      "label": "Hematology - Send-Away",
-      "items": [
+        "RETICULOCYTE COUNT",
         "AML MUTATION STUDIES",
         "ADAMTS 13 STUDY",
         "ANTI XA",
@@ -311,8 +297,8 @@ window.HPSF_2025_DATA = {
       ]
     },
     {
-      "id": "ANAT_ALL",
-      "label": "Anatomic Path - Histo & Cytology",
+      "id": "ANATOMIC_PATHOLOGY__HIST",
+      "label": "Anatomic Pathology (Histo & Cytology)",
       "items": [
         "HISTOCHEMISTRY STAIN",
         "HPE SURGICAL SPECIMEN",
@@ -321,13 +307,7 @@ window.HPSF_2025_DATA = {
         "FROZEN SECTION",
         "IMMUNOHISTOCHEMISTRY (IN-HOUSE)",
         "FLUID / WASH / BAL / CSF / EYE / URINE / SPUTUM CYTOLOGY",
-        "BRUSHING / NIPPLE / FNAC / PAP / SFA"
-      ]
-    },
-    {
-      "id": "ANAT_OUT",
-      "label": "Anatomic Path - Send-Away",
-      "items": [
+        "BRUSHING / NIPPLE / FNAC / PAP / SFA",
         "IHC & FISH HER2",
         "NEUROPATHOLOGY / SOFT TISSUE / LYMPHOMA / GENE PANELS",
         "TISSUE PCR & MUSCLE BIOPSY",
@@ -335,20 +315,14 @@ window.HPSF_2025_DATA = {
       ]
     },
     {
-      "id": "TRANSF_ALL",
+      "id": "TRANSFUSION_MEDICINE",
       "label": "Transfusion Medicine",
       "items": [
         "ABO & RHD GROUPING",
         "GSH",
         "GXM",
         "COOMBS TEST",
-        "ABO ANTIBODY TITRE"
-      ]
-    },
-    {
-      "id": "TRANSF_OUT",
-      "label": "Transfusion - Send-Away",
-      "items": [
+        "ABO ANTIBODY TITRE",
         "ANTIBODY IDENTIFICATION",
         "INVESTIGATION FOR TRALI",
         "PLATELET IMMUNOLOGY TEST",
@@ -357,6 +331,66 @@ window.HPSF_2025_DATA = {
     }
   ],
   "tests": [
+    {
+      "code": "CA / MG / PO4",
+      "name": "Bone & Mineral Panel (Calcium, Corrected Ca, Magnesium, Inorganic Phosphate)",
+      "scope": "IN",
+      "unit": "Chemical Pathology",
+      "specimen": "Blood",
+      "tube": "Lithium heparin",
+      "col": "GREEN",
+      "qty": "1",
+      "vol": "3 mL, mix gently (Paed: 0.5-1 mL)",
+      "form": "PER-PAT-301",
+      "tat": "4h; STAT/urgent: 90m",
+      "refLab": "Chem Path In-House",
+      "remarks": "Grouped mineral panel; avoid prolonged tourniquet (>1 min) and hemolysis."
+    },
+    {
+      "code": "LIPID PROFILE",
+      "name": "Lipid Profile Panel (Total Cholesterol, Triglyceride, HDL, Calculated LDL)",
+      "scope": "IN",
+      "unit": "Chemical Pathology",
+      "specimen": "Blood",
+      "tube": "Lithium heparin",
+      "col": "GREEN",
+      "qty": "1",
+      "vol": "3 mL, mix gently (Paed: 0.5-1 mL)",
+      "form": "PER-PAT-301",
+      "tat": "4 hours",
+      "refLab": "Chem Path In-House",
+      "remarks": "Grouped lipid panel; calculated LDL invalid if Triglyceride >4.5 mmol/L."
+    },
+    {
+      "code": "LFT",
+      "name": "Liver Function Test Panel (ALT, AST, ALP, Bilirubin, Albumin, Total Protein)",
+      "scope": "IN",
+      "unit": "Chemical Pathology",
+      "specimen": "Blood",
+      "tube": "Lithium heparin",
+      "col": "GREEN",
+      "qty": "1",
+      "vol": "3 mL, mix gently (Paed: 0.5-1 mL)",
+      "form": "PER-PAT-301",
+      "tat": "4h; STAT/urgent: 60-90m",
+      "refLab": "Chem Path In-House",
+      "remarks": "Grouped liver panel in one lithium heparin tube; avoid hemolysis."
+    },
+    {
+      "code": "RP / BUSE",
+      "name": "Renal Profile / Blood Urea & Electrolytes (Urea, Na, K, Cl, Creatinine)",
+      "scope": "IN",
+      "unit": "Chemical Pathology",
+      "specimen": "Blood",
+      "tube": "Lithium heparin",
+      "col": "GREEN",
+      "qty": "1",
+      "vol": "3 mL, mix gently (Paed: 0.5-1 mL)",
+      "form": "PER-PAT-301",
+      "tat": "4h; STAT/urgent: 90m",
+      "refLab": "Chem Path In-House",
+      "remarks": "Grouped panel covering urea, sodium, potassium, chloride & creatinine in a single tube."
+    },
     {
       "code": "ACETAMINOPHEN / PARACETAMOL",
       "name": "Acetaminophen / Paracetamol",
@@ -2560,7 +2594,7 @@ window.HPSF_2025_DATA = {
       "form": "PER-PAT-301",
       "tat": "24 hours",
       "refLab": "Hematology In-House",
-      "remarks": "Use dedicated/separate ESR tube (do not share routine EDTA tube); send separately with its own request form within 4 hours; paediatric EDTA tube not available."
+      "remarks": "Dedicated/separate ESR tube (not routine EDTA tube); send separately with its own request form within 4 hours; paediatric EDTA tube not available."
     },
     {
       "code": "FIBRINOGEN",
